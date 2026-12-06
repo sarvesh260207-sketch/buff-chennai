@@ -119,6 +119,73 @@
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
     .reveal.is-visible{opacity:1;transform:none}
     :focus-visible{outline:3px solid #ffbd24;outline-offset:4px}
+
+    /* BUFF flagship visual direction: oversized type + interactive CSS 3D food stage */
+    .hero{padding:58px 0 74px;background:radial-gradient(circle at 78% 44%,rgba(255,217,40,.22),transparent 32%),var(--cream)}
+    .hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(340px,.88fr);gap:34px}
+    h1{font-size:clamp(76px,10.7vw,146px);line-height:.77;letter-spacing:-.105em;max-width:800px}
+    h1 span{display:block;color:var(--blue);margin-left:.12em}
+    .hero-copy{font-size:17px;max-width:500px}
+    .hero-visual{min-height:500px;perspective:1100px}
+    .hero-stamp{inset:32px -4px 32px 28px;border-radius:46% 54% 35% 28%;transform:rotate(7deg)}
+    .hero-photo-frame{width:min(100%,410px);height:455px;border-width:7px;transform:rotate(-5deg) translateZ(24px);transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+    .hero-visual:hover .hero-photo-frame{transform:rotate(-1deg) translateZ(65px) scale(1.025)}
+    .photo-note{right:-10px;bottom:36px;padding:15px 20px;font-size:14px}
+    .mega-type{font:700 clamp(64px,12vw,164px)/.76 "Space Grotesk",sans-serif;letter-spacing:-.105em;text-transform:uppercase}
+    .mega-type .outline{color:transparent;-webkit-text-stroke:2px var(--blue)}
+    .food-world{position:relative;isolation:isolate;overflow:hidden;padding:100px 0 110px;background:#0755df;color:white}
+    .food-world:before,.food-world:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(255,255,255,.18);border-radius:50%;width:620px;height:620px;top:50%;left:50%;transform:translate(-50%,-50%)}
+    .food-world:after{width:790px;height:790px}
+    .food-world .kicker{color:var(--yellow)}
+    .food-world .kicker:before{background:var(--yellow)}
+    .food-world .world-heading{max-width:1000px;margin:18px 0 0;font-size:clamp(54px,9vw,118px);line-height:.82;letter-spacing:-.1em}
+    .world-heading span{color:var(--yellow)}
+    .world-intro{max-width:470px;color:#dce8ff;font-size:14px;line-height:1.8;margin:22px 0 0}
+    .food-stage{position:relative;min-height:570px;margin:26px auto 0;display:grid;place-items:center;perspective:1400px;touch-action:pan-y}
+    .stage-orbit{position:absolute;width:min(72vw,560px);aspect-ratio:1;border:1px solid rgba(255,255,255,.28);border-radius:50%;box-shadow:0 0 0 34px rgba(255,255,255,.035),0 0 0 72px rgba(255,255,255,.025)}
+    .stage-glow{position:absolute;width:min(52vw,410px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,217,40,.34),rgba(255,217,40,0) 68%);filter:blur(10px)}
+    .food-object{position:relative;width:min(62vw,490px);aspect-ratio:1;transform-style:preserve-3d;will-change:transform;transition:transform .18s ease-out;z-index:2}
+    .food-object:before{content:"";position:absolute;inset:9% 7% 2%;border-radius:50%;background:rgba(2,17,53,.4);filter:blur(35px);transform:translate3d(0,38px,-55px) rotateX(72deg)}
+    .food-object img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 34px 24px rgba(0,0,0,.28));transform:translateZ(48px);user-select:none;-webkit-user-drag:none}
+    .ingredient{position:absolute;z-index:3;padding:12px 17px;border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(255,255,255,.12);backdrop-filter:blur(12px);color:white;font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;box-shadow:0 12px 35px rgba(0,0,0,.12);animation:ingredientFloat 5s ease-in-out infinite}
+    .ingredient:before{content:"✳";color:var(--yellow);margin-right:8px}
+    .ingredient.one{top:14%;left:8%;transform:translateZ(90px)}
+    .ingredient.two{right:6%;top:28%;animation-delay:-1.6s}
+    .ingredient.three{bottom:13%;left:12%;animation-delay:-3s}
+    .stage-caption{position:absolute;right:3%;bottom:12%;max-width:190px;color:#dce8ff;font-size:11px;line-height:1.7;text-align:right}
+    .stage-caption strong{display:block;color:var(--yellow);font:700 20px "Space Grotesk";letter-spacing:-.04em}
+    .stage-controls{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:-4px}
+    .stage-hint{color:#dce8ff;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+    .stage-reset{border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:10px 16px;background:transparent;color:white;font-size:10px;font-weight:800;cursor:pointer}
+    .stage-reset:hover{background:var(--yellow);border-color:var(--yellow);color:var(--blue)}
+    .oversized-band{padding:36px 0 42px;overflow:hidden;background:var(--yellow);color:var(--blue)}
+    .oversized-band .mega-type{width:max-content;white-space:nowrap;animation:megaMarquee 24s linear infinite}
+    @keyframes megaMarquee{to{transform:translateX(-35%)}}
+    @keyframes ingredientFloat{0%,100%{translate:0 0}50%{translate:0 -13px}}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr 1fr;gap:20px}.hero-visual{min-height:410px}.hero-photo-frame{height:370px;width:320px}.food-stage{min-height:500px}}
+    @media(max-width:680px){
+      .hero{padding:46px 0 48px}.hero-grid{grid-template-columns:1fr;gap:4px}
+      h1{font-size:clamp(76px,18vw,116px);line-height:.79}
+      .hero-copy{font-size:14px}
+      .hero-visual{min-height:350px;margin-top:10px}
+      .hero-stamp{inset:15px 18px 14px 25px}
+      .hero-photo-frame{height:320px;width:270px}
+      .photo-note{right:0;bottom:12px}
+      .food-world{padding:76px 0 78px}
+      .food-world .world-heading{font-size:clamp(58px,13vw,88px)}
+      .food-stage{min-height:390px;margin-top:8px}
+      .food-object{width:min(82vw,370px)}
+      .stage-orbit{width:78vw;box-shadow:0 0 0 18px rgba(255,255,255,.035),0 0 0 38px rgba(255,255,255,.025)}
+      .ingredient{padding:9px 11px;font-size:8px}
+      .ingredient.one{left:0;top:12%}.ingredient.two{right:0;top:25%}.ingredient.three{left:0;bottom:12%}
+      .stage-caption{right:0;bottom:1%;max-width:130px;font-size:9px}
+      .stage-caption strong{font-size:16px}
+      .stage-controls{margin-top:12px;flex-wrap:wrap}
+      .oversized-band{padding:27px 0}
+      .oversized-band .mega-type{font-size:68px}
+    }
+    @media(prefers-reduced-motion:reduce){.ingredient,.oversized-band .mega-type{animation:none!important}.food-object{transition:none}}
+
     @media(max-width:850px){.hero-grid{gap:28px}.story-grid,.feeling-grid,.location-grid{gap:38px}.hero-visual{min-height:360px}.hero-photo-frame{height:340px;width:300px}.cards{gap:12px}.card-image{height:190px}.footer-grid{grid-template-columns:1fr 1fr}}
     @media(max-width:680px){
       .wrap{width:min(100% - 32px,560px)}
@@ -178,6 +245,27 @@
     </section>
 
     <div class="ticker" aria-label="BUFF brand message"><div class="ticker-track">✳ BUNS THAT BRING THE FUN　 ✳ SWEET TOOTH? SORTED.　 ✳ GOOD FOOD. BIG MOOD.　 ✳ CHENNAI, WE'RE HERE.　 ✳ BUNS THAT BRING THE FUN　 ✳ SWEET TOOTH? SORTED.　</div></div>
+
+
+    <section class="food-world" id="buff-world" aria-labelledby="world-title">
+      <div class="wrap">
+        <div class="kicker">The signature BUFF experience</div>
+        <h2 class="world-heading" id="world-title">MADE TO<br>MAKE YOU <span>LOOK.</span></h2>
+        <p class="world-intro">Meet a BUFF favourite in a whole new dimension. Move your pointer or tilt your phone to explore the food from every angle.</p>
+        <div class="food-stage" id="food-stage" aria-label="Interactive three-dimensional Chicken Spider Bun showcase">
+          <div class="stage-orbit" aria-hidden="true"></div><div class="stage-glow" aria-hidden="true"></div>
+          <span class="ingredient one">Signature bite</span>
+          <span class="ingredient two">Big flavour</span>
+          <span class="ingredient three">Made for cravings</span>
+          <div class="food-object" id="food-object">
+            <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_1200%2Ch_1200%2Cc_fit/FOOD_CATALOG/IMAGES/CMS/2026/10/13/1e46c5ec-dd19-4d90-a39e-c22682757bb0_11c28481-9cc1-4225-8ecd-88ece2fbfcbb.jpg" alt="BUFF Chicken Spider Bun, shown as a large floating product visual" loading="lazy" draggable="false">
+          </div>
+          <div class="stage-caption"><strong>THE SPIDER BUN</strong>One of the signature BUFF bites. Explore the visual, then discover the menu.</div>
+        </div>
+        <div class="stage-controls"><span class="stage-hint">↔ Move to explore · touch and drag on mobile</span><button class="stage-reset" id="stage-reset" type="button">RESET VIEW ↺</button></div>
+      </div>
+    </section>
+    <div class="oversized-band" aria-label="Good food, big mood"><div class="mega-type">GOOD FOOD. BIG MOOD. ✳ GOOD FOOD. BIG MOOD. ✳</div></div>
 
     <section id="story">
       <div class="wrap story-grid">
@@ -270,6 +358,53 @@
   </footer>
 
   <script>
+
+    // Interactive layered 3D product presentation. Motion is pointer-driven and
+    // deliberately restrained; on mobile, touch drag works without device sensors.
+    (() => {
+      const stage = document.getElementById("food-stage");
+      const object = document.getElementById("food-object");
+      const reset = document.getElementById("stage-reset");
+      if (!stage || !object) return;
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let targetX = 0, targetY = 0, currentX = 0, currentY = 0, dragging = false, startX = 0, startY = 0;
+      const render = () => {
+        currentX += (targetX - currentX) * .12;
+        currentY += (targetY - currentY) * .12;
+        object.style.transform = `rotateX(${currentY}deg) rotateY(${currentX}deg) translateZ(18px)`;
+        if (Math.abs(targetX-currentX)>.1 || Math.abs(targetY-currentY)>.1) requestAnimationFrame(render);
+      };
+      const move = (x,y) => {
+        const rect = stage.getBoundingClientRect();
+        const nx = (x - rect.left) / rect.width;
+        const ny = (y - rect.top) / rect.height;
+        targetX = (nx - .5) * 26;
+        targetY = (.5 - ny) * 20;
+        if (!reduceMotion) requestAnimationFrame(render);
+      };
+      stage.addEventListener("pointermove", e => { if (!dragging && e.pointerType === "mouse") move(e.clientX,e.clientY); });
+      stage.addEventListener("pointerdown", e => {
+        if (e.pointerType === "touch" || e.pointerType === "pen") { dragging = true; startX=e.clientX; startY=e.clientY; stage.setPointerCapture(e.pointerId); }
+      });
+      stage.addEventListener("pointermove", e => { if (dragging) move(e.clientX,e.clientY); });
+      const stop = () => { dragging = false; targetX = 0; targetY = 0; if (!reduceMotion) requestAnimationFrame(render); };
+      stage.addEventListener("pointerup", stop);
+      stage.addEventListener("pointercancel", stop);
+      stage.addEventListener("pointerleave", () => { if (!dragging) stop(); });
+      reset?.addEventListener("click", stop);
+      if (window.matchMedia("(hover: hover)").matches && !reduceMotion) {
+        let direction = 1;
+        const drift = () => {
+          if (!dragging && document.visibilityState === "visible") {
+            targetX = direction * 5; targetY = -2; direction *= -1;
+            requestAnimationFrame(render);
+          }
+          window.setTimeout(drift, 2600);
+        };
+        window.setTimeout(drift, 1000);
+      }
+    })();
+
     document.getElementById("year").textContent = new Date().getFullYear();
     const toggle = document.querySelector(".menu-toggle");
     const navLinks = document.querySelector(".nav-links");
