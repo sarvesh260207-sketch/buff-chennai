@@ -1,25 +1,33 @@
 # BUFF Chennai — Website
 
-A bright, responsive, scroll-led concept website for BUFF Chennai, designed around the brand's electric-blue and signature-yellow storefront identity.
+A responsive concept website for BUFF Chennai, using the brand's electric-blue and signature-yellow identity with a warm cream visual system.
 
 ## Experience
+
 - Responsive long-form scrolling layout
-- Blue-and-yellow brand palette
-- Signature food and bakery showcase
-- Customer review excerpts from the supplied listing
-- Four Chennai outlet discovery links
+- Premium cream, electric-blue and yellow colour palette
+- Hero, brand story and bakery showcase
+- Filterable menu-favourites cards
+- Customer review excerpts
+- Chennai outlet discovery links
 - Instagram, directions and click-to-call links
-- Scroll reveal animations and mobile layout
+- Accessible mobile navigation
+- Scroll reveal animations with reduced-motion support
 
 ## Run locally
+
 Open `index.html` in a browser or run:
 
 ```bash
 python -m http.server 8000
 ```
 
-## Before public/business launch
-This is an independent concept website, not an official BUFF publication. Confirm brand authorization, outlet addresses, opening hours, menu descriptions, prices and ordering URLs with BUFF before representing them as official. The displayed rating and review excerpts are from the supplied business listing.
+## Image and content notes
 
-## Image assets
-The page references the supplied reference photographs in `assets/` as WebP files. These must be committed to `assets/` for the images to render in the deployed site.
+The repository currently contains four small WebP reference photographs in `assets/`. The redesign keeps them at more restrained display sizes so they are not enlarged into oversized, visibly soft hero photography. These files are still low resolution; replace them with original high-resolution BUFF photographs before public/business launch. Do not treat AI-generated food or storefront imagery as authentic BUFF photography.
+
+Confirm brand authorization, outlet addresses, opening hours, menu descriptions, prices, review excerpts and ordering URLs with BUFF before representing them as official. The current website is an independent concept website, not an official BUFF publication.
+
+## Redesign branch
+
+The premium visual refresh is being developed on `feature/buff-premium-redesign`. The `main` branch has not been changed.
