@@ -94,7 +94,7 @@
     .location-link span{color:var(--blue);font-size:10px;white-space:nowrap}
     .gallery-section{padding-top:35px}
     .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
-    .gallery .menu-art{height:220px;border-radius:16px}
+    .gallery img{width:100%;height:220px;object-fit:cover;border-radius:16px;background:#e8dfcf}
     .gallery-cta{text-align:center;margin-top:26px}
     .end-section{padding:75px 0;background:var(--paper);text-align:center}
     .end-section h2{max-width:850px;margin:16px auto 20px;color:var(--blue);font-size:clamp(44px,7vw,82px)}
@@ -129,7 +129,7 @@
       .cards,.reviews{grid-template-columns:1fr}
       .card-image{height:250px}
       .gallery{grid-template-columns:repeat(2,1fr)}
-      .gallery .menu-art{height:180px}
+      .gallery img{height:180px}
       .stats{gap:20px}.stat strong{font-size:28px}
       .footer-grid{grid-template-columns:1fr;gap:18px}
       .ticker-track{font-size:14px}
@@ -161,7 +161,7 @@
         </div>
         <div class="hero-visual reveal" aria-label="BUFF bakery counter photograph">
           <div class="hero-stamp" aria-hidden="true"></div>
-          <div class="hero-photo-frame"><img src="assets/buff-counter.webp" alt="BUFF Chennai yellow bakery counter and display" fetchpriority="high"></div>
+          <div class="hero-photo-frame"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_1600%2Ch_640%2Cc_fill/RX_THUMBNAIL/IMAGES/VENDOR/2026/6/29/bd34720c-dbcf-41eb-b086-80d0a18d6eff_1399698.jpg" alt="BUFF Chennai outlet cover photograph from its Swiggy listing" fetchpriority="high"></div>
           <div class="photo-note">A little more BUFF ✳</div>
         </div>
       </div>
@@ -192,9 +192,9 @@
           <button class="filter-chip" type="button" data-filter="signature" aria-pressed="false">Signature picks</button>
         </div>
         <div class="cards">
-          <article class="card reveal" data-category="signature"><div class="card-image"><div class="menu-art art-soboro"><strong>SO<br>BORO</strong><span>Signature bun ✳</span></div></div><div class="card-body"><small>Signature pick</small><h3>SoBoRo</h3><p>BUFF's signature soft bun, described as its hero product in a May 2026 café feature.</p></div></article>
-          <article class="card reveal" data-category="bakes"><div class="card-image"><div class="menu-art art-ufo"><strong>UFO<br>BUN</strong><span>Big bite energy ✳</span></div></div><div class="card-body"><small>Savoury favourite</small><h3>Chicken Tikka UFO</h3><p>A stuffed bun with chicken tikka, cheese, ketchup and onions.</p></div></article>
-          <article class="card reveal" data-category="sweet"><div class="card-image"><div class="menu-art art-bombolone"><strong>BOMBO<br>LONE</strong><span>Sweet treat ✳</span></div></div><div class="card-body"><small>Sweet favourite</small><h3>Bombolone</h3><p>Italian-style filled doughnuts, with flavours listed including Nutella, hazelnut and pistachio.</p></div></article>
+          <article class="card reveal" data-category="signature"><div class="card-image"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_1200%2Ch_1200%2Cc_fit/FOOD_CATALOG/IMAGES/CMS/2026/10/13/1e46c5ec-dd19-4d90-a39e-c22682757bb0_11c28481-9cc1-4225-8ecd-88ece2fbfcbb.jpg" alt="BUFF Chicken Spider Bun, photographed for its Swiggy menu listing" loading="lazy"></div><div class="card-body"><small>Signature pick</small><h3>Chicken Spider Bun</h3><p>Spiced shredded chicken bun, listed among BUFF's menu favourites.</p></div></article>
+          <article class="card reveal" data-category="bakes"><div class="card-image"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_1200%2Ch_1200%2Cc_fit/FOOD_CATALOG/IMAGES/CMS/2026/10/16/6952ba8e-4189-4773-b06e-e66966ddde98_d8fe3286-bee5-48c8-a0f9-a10c7ce66819.jpg" alt="BUFF Chicken Tikka UFO bun from its Swiggy menu listing" loading="lazy"></div><div class="card-body"><small>Savoury favourite</small><h3>Chicken Tikka UFO</h3><p>Chicken tikka served in BUFF's distinctive UFO bun.</p></div></article>
+          <article class="card reveal" data-category="sweet"><div class="card-image"><img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_1200%2Ch_1200%2Cc_fit/FOOD_CATALOG/IMAGES/CMS/2026/10/16/78294c2b-4d74-4be6-8149-d4df20d7f9c1_75f0d0fd-3ba2-4d13-a63d-3986bd51ced8.png" alt="BUFF Nutella Bombolone from its Swiggy menu listing" loading="lazy"></div><div class="card-body"><small>Sweet favourite</small><h3>Nutella Bombolone</h3><p>A classic Nutella-filled Italian doughnut.</p></div></article>
         </div>
       </div>
     </section>
@@ -228,14 +228,15 @@
     </section>
 
     <section class="gallery-section">
-      <div class="wrap"><div class="kicker">A little more BUFF in your feed</div><h2>SCROLL. LIKE. CRAVE. REPEAT.</h2><p class="copy">Follow @buffchennai for the latest bakes, outlet updates and BUFF moments.</p>
+      <div class="wrap"><div class="kicker">A little more BUFF in your feed</div><h2>FRESH FROM THE BUFF MENU.</h2><p class="copy">Real menu photography from BUFF's public Swiggy listing. Follow @buffchennai for current updates.</p>
         <div class="gallery">
-          <div class="menu-art art-soboro" role="img" aria-label="Illustrated SoBoRo signature bun"><strong>SO<br>BORO</strong><span>Signature ✳</span></div>
-          <div class="menu-art art-ufo" role="img" aria-label="Illustrated chicken tikka UFO bun"><strong>UFO<br>BUN</strong><span>Savoury ✳</span></div>
-          <div class="menu-art art-bombolone" role="img" aria-label="Illustrated filled bombolone"><strong>BOMBO<br>LONE</strong><span>Sweet ✳</span></div>
-          <div class="menu-art" role="img" aria-label="BUFF blue and yellow brand artwork" style="background:linear-gradient(145deg,#0755df 0 58%,#ffd928 58%)"><strong style="color:white">BUFF</strong><span style="color:white">Chennai ✳</span></div>
+          <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_1200%2Ch_1200%2Cc_fit/FOOD_CATALOG/IMAGES/CMS/2026/10/13/1e46c5ec-dd19-4d90-a39e-c22682757bb0_11c28481-9cc1-4225-8ecd-88ece2fbfcbb.jpg" alt="BUFF Chicken Spider Bun" loading="lazy">
+          <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_1200%2Ch_1200%2Cc_fit/FOOD_CATALOG/IMAGES/CMS/2026/10/16/6952ba8e-4189-4773-b06e-e66966ddde98_d8fe3286-bee5-48c8-a0f9-a10c7ce66819.jpg" alt="BUFF Chicken Tikka UFO" loading="lazy">
+          <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_1200%2Ch_1200%2Cc_fit/FOOD_CATALOG/IMAGES/CMS/2026/10/16/78294c2b-4d74-4be6-8149-d4df20d7f9c1_75f0d0fd-3ba2-4d13-a63d-3986bd51ced8.png" alt="BUFF Nutella Bombolone" loading="lazy">
+          <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_1600%2Ch_640%2Cc_fill/RX_THUMBNAIL/IMAGES/VENDOR/2026/6/29/bd34720c-dbcf-41eb-b086-80d0a18d6eff_1399698.jpg" alt="BUFF Chennai outlet cover photograph" loading="lazy">
         </div>
-        <div class="gallery-cta"><a class="button" href="https://www.instagram.com/buffchennai/" target="_blank" rel="noopener noreferrer">FOLLOW @BUFFCHENNAI ↗</a></div>
+        <div class="gallery-cta"><a class="button" href="https://www.instagram.com/buffchennai/" target="_blank" rel="noopener noreferrer">FOLLOW @BUFFCHENNAI ↗</a><a class="button button-yellow" href="https://www.swiggy.com/city/chennai/buff-annanagar-rest1399698" target="_blank" rel="noopener noreferrer">VIEW BUFF MENU ↗</a></div>
+        <p class="copy" style="font-size:11px;margin-top:16px">Photo source: <a href="https://www.swiggy.com/city/chennai/buff-annanagar-rest1399698" target="_blank" rel="noopener noreferrer">BUFF's public Swiggy menu listing</a>. Confirm image reuse rights with BUFF / Swiggy before public launch.</p>
       </div>
     </section>
 
