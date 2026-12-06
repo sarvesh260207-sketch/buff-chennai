@@ -37,7 +37,7 @@ dialog{width:min(470px,calc(100% - 28px));padding:0;border:0;border-radius:22px;
 
 /* ---------- Premium experience layer ---------- */
 :root{--blue:#0755df;--navy:#082f91;--yellow:#ffdc35;--cream:#fbf7ef;--paper:#fffefa;--ink:#101c35;--muted:#667085;--line:#e9e1d4;--shadow:0 24px 70px #10234a18}
-body{background:var(--cream);letter-spacing:-.012em}::selection{background:var(--yellow);color:var(--navy)}
+body{background:var(--cream);letter-spacing:-.012em;overflow-x:hidden}::selection{background:var(--yellow);color:var(--navy)}
 .announcement{font-size:10px;padding:10px 12px;letter-spacing:.19em}
 header{transition:box-shadow .25s,background .25s}header.scrolled{box-shadow:0 10px 35px #0b245015;background:#fbf7eff2}
 .nav{height:78px}.brand{font-size:39px}.brand b{width:39px;height:39px;border-radius:12px;transform:rotate(-5deg)}
@@ -154,10 +154,21 @@ html.no-js .menu-static-fallback{display:block}
 .fallback-item img{width:100%;height:110px;object-fit:cover;border-radius:8px;background:#e8dfcf}
 .fallback-item strong{font:700 13px "Space Grotesk";color:var(--ink);margin:6px 0 2px;text-align:center;line-height:1.2}
 .fallback-price{font:800 13px "Space Grotesk";color:var(--blue);margin-bottom:6px}
+img{display:block;max-width:100%}
+/* BUFF opening brand reveal */
+.buff-intro{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;overflow:hidden;background:#2045f5;opacity:1;visibility:visible;animation:buffIntroOut .65s ease 2.55s forwards;}
+.buff-intro-mark{display:block;width:min(64vw,940px);height:auto;opacity:0;transform:scale(.97);animation:buffLogoIn .55s cubic-bezier(.2,.8,.2,1) .15s forwards;}
+.buff-intro-mark text{font-family:Arial Black,Impact,sans-serif;font-size:300px;font-weight:900;letter-spacing:-22px;fill:#ffe13b;paint-order:stroke;stroke:#ffe13b;stroke-width:5px;stroke-linejoin:round;}
+@keyframes buffLogoIn{to{opacity:1;transform:scale(1)}}
+@keyframes buffIntroOut{0%{opacity:1;visibility:visible}99%{visibility:visible}100%{opacity:0;visibility:hidden;pointer-events:none}}
+@media(prefers-reduced-motion:reduce){.buff-intro{animation:none;opacity:0;visibility:hidden}.buff-intro-mark{animation:none;opacity:1}}
 </style>
 </head>
 <body>
-<div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="buff-intro" aria-label="BUFF" role="img">
+    <svg class="buff-intro-mark" viewBox="0 0 1200 420" aria-hidden="true" focusable="false"><text x="50%" y="76%" text-anchor="middle">BUFF</text></svg>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
 <div class="announcement">Chennai, say hello to your next favourite bite ✳</div>
 <header><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="#home"><b>B</b>uff</a><div class="links" id="links"><a href="#story">OUR STORY</a><a href="#menu">THE MENU</a><a href="#feeling">THE BUFF FEELING</a><a href="#locations">FIND US</a></div><a class="btn" href="#locations">FIND YOUR BUFF ↘</a><button class="toggle" aria-label="Open navigation" aria-expanded="false">☰</button></nav></header>
 <main id="home">
