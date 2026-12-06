@@ -1,18 +1,18 @@
 # BUFF Chennai — Website
 
-A responsive concept website for BUFF Chennai, using the brand's electric-blue and signature-yellow identity with a warm cream visual system.
+A responsive website concept for BUFF Chennai, using the brand's electric-blue and signature-yellow identity with a warm cream visual system.
 
 ## Experience
 
-- Responsive long-form scrolling layout
-- Premium cream, electric-blue and yellow colour palette
-- Hero, brand story and bakery showcase
-- Filterable menu-favourites cards
-- Customer review excerpts
-- Chennai outlet discovery links
-- Instagram, directions and click-to-call links
-- Accessible mobile navigation
-- Scroll reveal animations with reduced-motion support
+- Responsive long-form layout with mobile navigation
+- Cream, electric-blue and yellow colour palette
+- Hero and brand-story sections
+- Custom illustrated menu panels to avoid stretching low-resolution photos
+- Menu cards for SoBoRo, Chicken Tikka UFO and Bombolone
+- Chennai listing links that direct visitors to current external listings
+- Instagram and editorial feature links
+- Accessible menu filters, focus states and reduced-motion support
+- Basic search and social-sharing metadata
 
 ## Run locally
 
@@ -22,12 +22,14 @@ Open `index.html` in a browser or run:
 python -m http.server 8000
 ```
 
-## Image and content notes
+## Content and launch notes
 
-The repository currently contains four small WebP reference photographs in `assets/`. The redesign keeps them at more restrained display sizes so they are not enlarged into oversized, visibly soft hero photography. These files are still low resolution; replace them with original high-resolution BUFF photographs before public/business launch. Do not treat AI-generated food or storefront imagery as authentic BUFF photography.
-
-Confirm brand authorization, outlet addresses, opening hours, menu descriptions, prices, review excerpts and ordering URLs with BUFF before representing them as official. The current website is an independent concept website, not an official BUFF publication.
+- The menu descriptions are based on publicly available BUFF listings and a May 2026 editorial feature. Availability and prices can vary; confirm with BUFF before publication.
+- The four supplied WebP photographs are low-resolution. The redesigned menu and gallery use custom brand artwork rather than enlarging those photos. The remaining hero/story photos should be replaced with owner-approved high-resolution originals.
+- Outlet listings can change. Confirm exact addresses, opening hours, current operating status and links with BUFF before public launch. Alwarpet was reported sealed by the Greater Chennai Corporation on 1 November 2026; it is therefore not presented as a current visit recommendation here.
+- Confirm business authorization, official social links, review permissions and all factual copy before representing this concept as BUFF's official website.
+- This is a website concept, not a verified official BUFF publication.
 
 ## Redesign branch
 
-The premium visual refresh is being developed on `feature/buff-premium-redesign`. The `main` branch has not been changed.
+The refresh is being developed on `feature/buff-premium-redesign`. The `main` branch has not been changed.
