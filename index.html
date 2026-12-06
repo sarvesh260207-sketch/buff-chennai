@@ -94,7 +94,7 @@
     .location-link span{color:var(--blue);font-size:10px;white-space:nowrap}
     .gallery-section{padding-top:35px}
     .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
-    .gallery img{width:100%;height:220px;object-fit:cover;border-radius:16px;background:#e8dfcf}
+    .gallery .menu-art{height:220px;border-radius:16px}
     .gallery-cta{text-align:center;margin-top:26px}
     .end-section{padding:75px 0;background:var(--paper);text-align:center}
     .end-section h2{max-width:850px;margin:16px auto 20px;color:var(--blue);font-size:clamp(44px,7vw,82px)}
@@ -129,7 +129,7 @@
       .cards,.reviews{grid-template-columns:1fr}
       .card-image{height:250px}
       .gallery{grid-template-columns:repeat(2,1fr)}
-      .gallery img{height:180px}
+      .gallery .menu-art{height:180px}
       .stats{gap:20px}.stat strong{font-size:28px}
       .footer-grid{grid-template-columns:1fr;gap:18px}
       .ticker-track{font-size:14px}
@@ -202,7 +202,7 @@
     <section class="feeling-section">
       <div class="wrap feeling-grid">
         <div class="reveal"><div class="kicker">The BUFF feeling</div><h2>COME HUNGRY.<br>LEAVE HAPPY.</h2><p class="copy">A bold blue sign. A sunny yellow counter. Trays full of bakes. BUFF's spaces are made to catch your eye — and keep you coming back for another bite.</p><div class="stats"><div class="stat"><strong>01</strong><span>Signature SoBoRo</span></div><div class="stat"><strong>✳</strong><span>Fresh-baked spirit</span></div><div class="stat"><strong>CHN</strong><span>Made for Chennai cravings</span></div></div></div>
-        <img class="feeling-photo reveal" src="assets/buff-cafe-interior.webp" alt="BUFF cafe interior" loading="lazy">
+        <div class="feeling-photo reveal" role="img" aria-label="BUFF brand colours and signature bakery mood" style="display:grid;place-items:center;background:linear-gradient(145deg,#0755df 0 58%,#ffd928 58%);color:white;text-align:center"><div style="font:700 clamp(58px,8vw,92px)/.85 'Space Grotesk';letter-spacing:-.09em">GOOD<br><span style="color:#ffd928">FOOD.</span><br>BIG<br>MOOD.</div></div>
       </div>
     </section>
 
@@ -229,7 +229,12 @@
 
     <section class="gallery-section">
       <div class="wrap"><div class="kicker">A little more BUFF in your feed</div><h2>SCROLL. LIKE. CRAVE. REPEAT.</h2><p class="copy">Follow @buffchennai for the latest bakes, outlet updates and BUFF moments.</p>
-        <div class="gallery"><img src="assets/buff-counter.webp" alt="BUFF storefront counter" loading="lazy"><img src="assets/buff-customer-moment.webp" alt="A BUFF customer moment" loading="lazy"><img src="assets/buff-cafe-interior.webp" alt="BUFF cafe interior" loading="lazy"><img src="assets/buff-tambaram-customer.webp" alt="Customer enjoying BUFF" loading="lazy"></div>
+        <div class="gallery">
+          <div class="menu-art art-soboro" role="img" aria-label="Illustrated SoBoRo signature bun"><strong>SO<br>BORO</strong><span>Signature ✳</span></div>
+          <div class="menu-art art-ufo" role="img" aria-label="Illustrated chicken tikka UFO bun"><strong>UFO<br>BUN</strong><span>Savoury ✳</span></div>
+          <div class="menu-art art-bombolone" role="img" aria-label="Illustrated filled bombolone"><strong>BOMBO<br>LONE</strong><span>Sweet ✳</span></div>
+          <div class="menu-art" role="img" aria-label="BUFF blue and yellow brand artwork" style="background:linear-gradient(145deg,#0755df 0 58%,#ffd928 58%)"><strong style="color:white">BUFF</strong><span style="color:white">Chennai ✳</span></div>
+        </div>
         <div class="gallery-cta"><a class="button" href="https://www.instagram.com/buffchennai/" target="_blank" rel="noopener noreferrer">FOLLOW @BUFFCHENNAI ↗</a></div>
       </div>
     </section>
