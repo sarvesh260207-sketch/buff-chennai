@@ -76,31 +76,32 @@ dialog{border-radius:26px;overflow:hidden}dialog img{height:255px;background:#f1
 .menu-book-open:focus-visible{outline:3px solid #ffbd24;outline-offset:4px}
 
 .flip-book-wrap{position:relative;max-width:1000px;margin:26px auto 0;border:1px solid var(--line);border-radius:22px;background:#fff;box-shadow:0 28px 70px #10234a14;overflow:hidden;display:flex;flex-direction:column;align-items:center}
-.book{position:relative;width:100%;height:560px;perspective:1600px;overflow:hidden}
+.book{position:relative;width:100%;height:560px;perspective:1600px;transform-style:preserve-3d;overflow:visible}
 @media(min-width:900px){.book{width:860px;height:540px}}
 @media(max-width:899px){.book{width:100%;height:420px}}
 @media(max-width:650px){.book{height:360px}}
 
 .book-cover{position:absolute;top:0;left:0;width:100%;height:100%;transform-origin:left center;backface-visibility:visible;transition:transform 0.8s cubic-bezier(.25,.46,.45,.94);z-index:40;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .book-cover:focus-visible{outline:3px solid #ffbd24;outline-offset:6px}
-.cover-front{background:linear-gradient(150deg,#fbf7ef 0%,#fffefa 55%,#f3e9d2 100%);border:3px solid var(--navy);width:92%;height:90%;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 20px 50px #071d5530,inset 0 0 40px #ffffff80;position:relative;overflow:hidden}
+.cover-front{background:linear-gradient(150deg,#fbf7ef 0%,#fffefa 55%,#f3e9d2 100%);border:3px solid var(--navy);width:92%;height:90%;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 20px 50px #071d5530,inset 0 0 40px #ffffff80;position:relative;overflow:hidden;backface-visibility:hidden;transform:rotateY(0deg);transition:transform 0.8s cubic-bezier(.25,.46,.45,.94),opacity 0.4s}
 .cover-front:before{content:"✳";position:absolute;top:14px;right:18px;font-size:130px;color:#0755df15;pointer-events:none}
 .cover-brand{font:800 40px "Space Grotesk";letter-spacing:-.04em;color:var(--navy);margin:6px 0 2px}
 .cover-brand b{color:var(--blue)}
 .cover-title{font:700 30px "Space Grotesk";color:var(--blue);letter-spacing:.06em}
 .cover-sub{color:var(--muted);font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
 .cover-hint{margin-top:14px;font:600 11px "DM Sans";color:#0755df;letter-spacing:.08em}
-.cover-inside{position:absolute;top:0;left:0;width:100%;height:100%;background:#fffefa;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotateY(180deg);backface-visibility:visible;opacity:0;transition:opacity 0.6s ease}
-.book-cover.open .cover-inside{opacity:1}
+.cover-inside{position:absolute;top:0;left:0;width:100%;height:100%;background:#fffefa;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotateY(180deg);backface-visibility:hidden;opacity:0;pointer-events:none;transition:transform 0.8s cubic-bezier(.25,.46,.45,.94),opacity 0.6s ease}
+.book-cover.open .cover-front{transform:rotateY(-180deg);opacity:0;pointer-events:none}
+.book-cover.open .cover-inside{transform:rotateY(0deg);opacity:1;pointer-events:auto}
 .cover-inside strong{font:700 22px "Space Grotesk";color:var(--navy);display:block;margin-bottom:4px}
 .cover-inside p{color:var(--muted);font-size:12px;line-height:1.6;max-width:240px;padding:0 20px}
 
-.page-stack{position:absolute;top:0;left:0;width:100%;height:100%;z-index:20}
+.page-stack{position:absolute;top:0;left:0;width:100%;height:100%;z-index:20;transform-style:preserve-3d}
 .spread{position:absolute;top:0;left:0;width:100%;height:100%;transform-origin:left center;backface-visibility:hidden;transform:rotateY(-180deg);z-index:10;transition:transform 0.75s cubic-bezier(.25,.46,.45,.94);display:flex;align-items:center;justify-content:center}
 .spread.current{transform:rotateY(0deg);z-index:22}
-.spread-inner{width:94%;height:88%;display:flex}
-@media(max-width:899px){.spread-inner{width:96%;height:90%;flex-direction:column}}
-.page-left,.page-right{flex:1;display:flex;flex-direction:column;padding:26px 22px;overflow:hidden}
+.spread-inner{width:100%;height:100%;display:flex}
+@media(max-width:899px){.spread-inner{width:100%;height:100%;flex-direction:column}}
+.page-left,.page-right{flex:1;display:flex;flex-direction:column;padding:26px 22px;overflow:hidden;background:var(--paper)}
 @media(max-width:899px){.page-left,.page-right{padding:20px 16px}}
 .page-left{border-right:1px solid #efe3cb}
 @media(max-width:899px){.page-left{border-right:none;border-bottom:1px solid #efe3cb;display:none}}
